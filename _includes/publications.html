@@ -1,0 +1,27 @@
+<section class="block" aria-labelledby="publications">
+  <h2 id="publications">Publications</h2>
+  <ol class="pubs">
+    {% for p in site.data.publications.main %}
+    <li class="pub">
+      <a class="thumb" href="{{ p.page | default: p.pdf }}" tabindex="-1" aria-hidden="true">
+        {% if p.image %}<img src="{{ p.image }}" alt="" loading="{% if forloop.index > 2 %}lazy{% else %}eager{% endif %}">{% endif %}
+      </a>
+      <div class="meta">
+        {% if p.conference_short %}<span class="venue{% if p.conference_short == 'arXiv' %} pre{% endif %}">{{ p.conference_short }}</span>{% endif %}
+        <h3 class="title"><a href="{{ p.pdf }}">{{ p.title }}</a></h3>
+        <p class="authors">{{ p.authors }}</p>
+        <p class="where">{{ p.conference }}</p>
+        <p class="btns">
+          {% if p.pdf %}<a href="{{ p.pdf }}"><i class="fa-regular fa-file-lines"></i>Paper</a>{% endif %}
+          {% if p.code %}<a href="{{ p.code }}"><i class="fa-brands fa-github"></i>Code</a>{% endif %}
+          {% if p.page %}<a href="{{ p.page }}"><i class="fa-solid fa-globe"></i>Project page</a>{% endif %}
+          {% if p.bibtex %}<a href="{{ p.bibtex }}"><i class="fa-solid fa-quote-right"></i>BibTeX</a>{% endif %}
+          {% if p.notes %}<em class="note">{{ p.notes }}</em>{% endif %}
+          {% if p.others %}{{ p.others }}{% endif %}
+        </p>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="legend">* Corresponding author</p>
+</section>
