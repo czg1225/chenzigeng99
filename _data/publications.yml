@@ -1,4 +1,13 @@
 main:
+  - title: "PEAR-Go: Learning to Use Robots Efficiently"
+    authors: <u>Zigeng Chen</u>, Zhenxiong Tan, Ruonan Yu, Xinchao Wang*
+    conference_short: Arxiv
+    conference: Preprint 2026.
+    pdf: https://arxiv.org/pdf/2612.29072
+    code: https://github.com/czg1225/PEAR-Go
+    page: https://czg1225.github.io/PEAR-Go-Project-Page/
+    image: ./assets/img/teaser_peargo.png
+
   - title: "DMax: Aggressive Parallel Decoding for dLLMs"
     authors: <u>Zigeng Chen</u>, Gongfan Fang, Xinyin Ma, Ruonan Yu, Xinchao Wang*
     conference_short: NeurIPS
