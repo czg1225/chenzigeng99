@@ -14,6 +14,7 @@ I am a second-year Ph.D. student at [xML LAB](https://sites.google.com/view/xml-
 
 ## News
 - **[Dec. 2026]** One first-author paper about efficient robot-use agents, [PEAR-Go](https://arxiv.org/abs/2612.29072), is released on arXiv.
+- **[Sep. 2026]** One first-author paper about aggressive parallel decoding for dLLMs, [DMax](https://arxiv.org/abs/2604.08302), is accepted to NeurIPS 2026.
 - **[Jan. 2026]** One first-author paper about efficient dLLMs is accepted to ICLR 2026.
 - **[Sep. 2025]** One first-author paper about efficient reasoning model is accepted to NeurIPS 2025.
 - **[Feb. 2025]** One first-author paper about efficient visual auto-regressive modeling is accepted to CVPR 2025.
