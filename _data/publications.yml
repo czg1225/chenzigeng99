@@ -1,6 +1,6 @@
 main:
   - title: "PEAR-Go: Learning to Use Robots Efficiently"
-    authors: <u>Zigeng Chen</u>, Zhenxiong Tan, Ruonan Yu, Xinchao Wang*
+    authors: <u>Zigeng Chen</u>†, Zhenxiong Tan†, Ruonan Yu†, Xinchao Wang*
     conference_short: arXiv
     conference: Preprint 2026.
     pdf: https://arxiv.org/pdf/2612.29072
