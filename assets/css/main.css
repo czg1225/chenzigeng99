@@ -242,12 +242,12 @@ h2 {
 
 .venue {
   display: inline-block;
-  margin-bottom: 8px;
-  padding: 2px 9px;
+  margin-bottom: 10px;
+  padding: 4px 13px;
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--accent);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.6;
   letter-spacing: 0.01em;
