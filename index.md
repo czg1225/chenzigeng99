@@ -13,9 +13,10 @@ I am a second-year Ph.D. student at [xML LAB](https://sites.google.com/view/xml-
 - **Low-level Vision:** computational photography, super-resolution.
 
 ## News
-- **[Jan. 2026]** One first-auther paper about efficient dLLMs is accepted to ICLR 2026.
-- **[Sep. 2025]** One first-auther paper about efficient reasoning model is accepted to NeurIPS 2025.
-- **[Feb. 2025]** One first-auther paper about efficient visual auto-regressive modeling is accepted to CVPR 2025.
+- **[Dec. 2026]** One first-author paper about efficient robot-use agents, [PEAR-Go](https://arxiv.org/abs/2612.29072), is released on arXiv.
+- **[Jan. 2026]** One first-author paper about efficient dLLMs is accepted to ICLR 2026.
+- **[Sep. 2025]** One first-author paper about efficient reasoning model is accepted to NeurIPS 2025.
+- **[Feb. 2025]** One first-author paper about efficient visual auto-regressive modeling is accepted to CVPR 2025.
 
 
 {% include_relative _includes/publications.md %}
