@@ -9,7 +9,7 @@ I am a second-year Ph.D. student at [xML LAB](https://sites.google.com/view/xml-
 ## Research Interests
 
 - **Efficient AI:** model compression, model acceleration, distributed computing.
-- **Generative Model:** diffusion models, large language models, mutimodal models.
+- **Generative Model:** diffusion models, large language models, multimodal models.
 - **Low-level Vision:** computational photography, super-resolution.
 
 ## News
